@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shine Restaurant | Authentic Tamil Nadu Family Feast (Demo)</title>
+    <meta
+      name="description"
+      content="Demo website for Shine Restaurant, a family restaurant in Tamil Nadu serving wood-fired biryani, banana leaf meals, tiffin, and filter coffee."
+    />
+    <meta name="theme-color" content="#0F5B36" />
+
+    <!-- Open Graph / Social Share -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Shine Restaurant — Tamil Nadu Family Feast (Demo)" />
+    <meta
+      property="og:description"
+      content="Interactive 3D demo website for Shine Restaurant. Built for restaurant owners looking to win more dine-in and WhatsApp orders."
+    />
+    <meta property="og:image" content="./og-image.svg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Shine Restaurant — Tamil Nadu Family Feast (Demo)" />
+    <meta
+      name="twitter:description"
+      content="Interactive 3D demo website for Shine Restaurant in Tamil Nadu."
+    />
+    <meta name="twitter:image" content="./og-image.svg" />
+
+    <!-- Google Fonts: Syne (Display), Plus Jakarta Sans (Body), Noto Sans Tamil -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+Tamil:wght@500;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Syne:wght@700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Demo Restaurant Structured Data (Schema.org) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Restaurant",
+        "name": "Shine Restaurant (Demo Website)",
+        "description": "Demo family restaurant website for Shine Restaurant in Tamil Nadu. Sample menu, prices, and reviews for demonstration purposes.",
+        "servesCuisine": ["South Indian", "Tamil Nadu", "Chettinad", "Biryani"],
+        "priceRange": "₹₹",
+        "telephone": "+919043795926",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "42 Anna Salai, Sample Nagar",
+          "addressLocality": "Madurai",
+          "addressRegion": "TN",
+          "postalCode": "625001",
+          "addressCountry": "IN"
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday",
+              "Sunday"
+            ],
+            "opens": "07:00",
+            "closes": "22:30"
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

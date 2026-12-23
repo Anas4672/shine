@@ -1,0 +1,111 @@
+.site-footer-wrap {
+  position: relative;
+  background: var(--color-rice-warm);
+}
+
+.footer-wave {
+  display: block;
+  width: 100%;
+  height: clamp(38px, 6vw, 72px);
+  margin-bottom: -1px;
+}
+
+.site-footer {
+  background: var(--color-coffee);
+  color: var(--color-rice);
+  padding-top: 28px;
+  padding-bottom: calc(88px + env(safe-area-inset-bottom));
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 28px;
+}
+
+.footer-brand__title {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 1.55rem;
+  color: var(--color-turmeric);
+}
+
+html[lang='ta'] .footer-brand__title {
+  font-family: var(--font-tamil);
+}
+
+.footer-brand__desc {
+  margin-top: 8px;
+  color: rgba(255, 249, 236, 0.8);
+  font-size: 0.92rem;
+  max-width: 38ch;
+}
+
+.footer-enquiries__title {
+  font-size: 0.82rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--color-turmeric-soft);
+  margin-bottom: 12px;
+}
+
+.footer-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.footer-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 16px;
+  min-height: 44px;
+  border-radius: var(--radius-pill);
+  font-weight: 700;
+  font-size: 0.88rem;
+  background: rgba(255, 249, 236, 0.1);
+  border: 1px solid rgba(255, 249, 236, 0.22);
+  color: var(--color-rice);
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.footer-pill:hover {
+  background: var(--color-turmeric);
+  color: var(--color-coffee);
+  transform: translateY(-2px);
+}
+
+.footer-bottom {
+  margin-top: 28px;
+  padding-top: 18px;
+  border-top: 1px solid rgba(255, 249, 236, 0.15);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 0.86rem;
+  color: rgba(255, 249, 236, 0.82);
+}
+
+.footer-demo-cta {
+  font-weight: 700;
+  color: var(--color-turmeric);
+}
+
+@media (min-width: 768px) {
+  .site-footer {
+    padding-bottom: 36px;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr 1.1fr;
+    align-items: center;
+  }
+
+  .footer-bottom {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+}

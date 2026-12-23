@@ -1,0 +1,34 @@
+:root {
+  /* Core Brand Palette */
+  --color-leaf: #0F5B36;
+  --color-leaf-deep: #093C23;
+  --color-leaf-bright: #187A4A;
+  --color-chilli: #B3202A;
+  --color-chilli-dark: #8E161E;
+  --color-turmeric: #F6B21A;
+  --color-turmeric-soft: #FFD466;
+  --color-rice: #FFF9EC;
+  --color-rice-warm: #F5EBD4;
+  --color-coffee: #3A1F14;
+  --color-coffee-muted: #5C3A2B;
+
+  /* Typography */
+  --font-display: 'Syne', 'Plus Jakarta Sans', system-ui, sans-serif;
+  --font-body: 'Plus Jakarta Sans', 'Noto Sans Tamil', system-ui, sans-serif;
+  --font-tamil: 'Noto Sans Tamil', 'Plus Jakarta Sans', system-ui, sans-serif;
+
+  /* Layout & Spacing */
+  --container-max: 1200px;
+  --gutter: clamp(16px, 4vw, 32px);
+  --radius-sm: 10px;
+  --radius-md: 18px;
+  --radius-lg: 28px;
+  --radius-pill: 999px;
+
+  /* Shadows */
+  --shadow-soft: 0 12px 32px rgba(58, 31, 20, 0.14);
+  --shadow-glow: 0 18px 48px rgba(246, 178, 26, 0.24);
+
+  /* Transitions */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+}

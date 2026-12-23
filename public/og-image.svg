@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="70%">
+      <stop offset="0%" stop-color="#177848"/>
+      <stop offset="100%" stop-color="#0B4327"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFD15C"/>
+      <stop offset="100%" stop-color="#F6B21A"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="600" cy="315" r="240" fill="#F6B21A" opacity="0.12"/>
+  <text x="600" y="210" text-anchor="middle" fill="#F6B21A" font-family="sans-serif" font-size="110" font-weight="800">விருந்து</text>
+  <text x="600" y="340" text-anchor="middle" fill="#FFF9EC" font-family="sans-serif" font-size="76" font-weight="800">SHINE RESTAURANT</text>
+  <text x="600" y="410" text-anchor="middle" fill="#FFF9EC" opacity="0.9" font-family="sans-serif" font-size="32" font-weight="500">Tamil Nadu Family Feast • Interactive 3D Demo</text>
+  <rect x="445" y="460" width="310" height="64" rx="32" fill="#B3202A"/>
+  <text x="600" y="502" text-anchor="middle" fill="#FFF9EC" font-family="sans-serif" font-size="26" font-weight="700">Order &amp; Book Demo</text>
+</svg>
